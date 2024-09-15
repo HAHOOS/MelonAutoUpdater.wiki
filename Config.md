@@ -16,6 +16,7 @@ If set to `true`, the plugin will be enabled and check for updates, otherwise it
 
 ### BruteCheck `(Default: false)`
 If set to `true`, when there's no download link provided with mod/plugin, it will check every supported platform providing the Name & Author
+
 **WARNING: You may get rate-limited with large amounts of mods/plugins, use with caution**
 
 ## Extensions.cfg
