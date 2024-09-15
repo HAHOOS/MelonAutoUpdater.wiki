@@ -27,7 +27,7 @@ If set to `true`, an extension with a name provided in place of `[Name]` will be
 
 ## Theme.cfg
 
-This is the config file for theme. Check [placeholder] for more info
+This is the config file for theme. Check [Themes](https://github.com/HAHOOS/MelonAutoUpdater/wiki/Themes#config) for more info
 
 # Included Extensions Config
 
