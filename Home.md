@@ -1,3 +1,3 @@
 Welcome to the MelonAutoUpdater wiki!
 
-MelonAutoUpdater, as the name suggests, automatically updates Melon's! (Mods). It does that by checking the provided download link with the mod and checks if it is recognized with Search Extensions. What are Search Extensions? Search Extensions are a way to implement auto-updating support for new platforms! Currently the included extensions are Github and Thunderstore.
+MelonAutoUpdater, as the name suggests, automatically updates Melons! (Mods). It does that by checking the provided download link with the mod and checks if it is recognized with Search Extensions, if none of the links are recognized, then if enabled in the config it will brute check (check every platform that has brute checking enabled) and try to find the Melon using its Name and Author. What are Search Extensions? Search Extensions are a way to implement auto-updating support for new platforms! Currently the included extensions are Github and Thunderstore.
