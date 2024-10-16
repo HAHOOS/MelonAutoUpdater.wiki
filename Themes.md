@@ -7,7 +7,7 @@ Themes are a way to customize your MelonAutoUpdater logs a bit to be **_colorful
 To edit your theme, go to `UserData/MelonAutoupdater` and open the `theme.cfg` file. You should see something like this:
 ![Config of theme.cfg](https://github.com/HAHOOS/MelonAutoUpdater/blob/master/.github/Images/ThemeConfig.png)
 
-The values are in an eight-digit HEX, like `#ff000000`, but the last 2 digits (the alpha channel) should not be changed to anything besides 00
+The values are in an six-digit HEX (can use eight-digit HEX aswell), example of a six-digit HEX: `#ff0000`
 
 Now in the next section I will show you what changes what
 
